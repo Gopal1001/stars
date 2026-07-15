@@ -1,0 +1,17 @@
+from Utils import *
+
+SquareStar()
+RightangleStar()
+RightangleStar123()
+RightAngle123()
+InverseTriangle()
+InverseTriangle123()
+HalfTriangle()
+InverseHalfTri()
+DiaTriangle()
+HalfDiamond()
+RiTriangle01()
+Seq12Triangle()
+RiTrinagleABC()
+InverTriABC()
+SeqABCTri()
